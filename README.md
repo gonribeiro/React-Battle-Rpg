@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img  src="https://img.shields.io/static/v1?label=license&message=MIT&color=orange&labelColor=121214" alt="License">
+  <img  src="https://img.shields.io/static/v1?label=code&message=MIT%20%C2%B7%20content%3A%20all%20rights%20reserved&color=orange&labelColor=121214" alt="License">
 
   <img src="https://img.shields.io/github/forks/gonribeiro/React-Battle-Rpg?label=forks&message=MIT&color=orange&labelColor=121214" alt="Forks">
 
@@ -53,7 +53,7 @@ O aplicativo estará disponível para acesso em seu navegador em http://localhos
 
 ## 📝 Licença
 
-Este projeto está licenciado sob a Licença MIT. Veja o arquivo de [LICENÇA](LICENSE.md) para detalhes
+O **código-fonte** está licenciado sob a Licença MIT. A **história, os personagens, os diálogos, as imagens e a música** são obra do autor e **não** estão cobertos por ela: todos os direitos reservados. Veja o arquivo de [LICENÇA](LICENSE.md) para detalhes.
 
 ---
 <p align="center">História e Jogo criado por 💜 Tiago Ribeiro</p>
